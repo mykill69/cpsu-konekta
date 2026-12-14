@@ -7,7 +7,10 @@ interface OTPRecord {
   attempts: number
 }
 
-const otpStore = new Map<string, OTPRecord>()
+// Keep one Map for the whole server process. Without globalThis, each route
+// (send-otp, verify-otp) can get its own module copy in dev and its own empty Map.
+const globalForOtp = globalThis as unknown as { otpStore?: Map<string, OTPRecord> }
+const otpStore = globalForOtp.otpStore ?? (globalForOtp.otpStore = new Map<string, OTPRecord>())
 
 export function generateOTP(): string {
   return Math.floor(100000 + Math.random() * 900000).toString()

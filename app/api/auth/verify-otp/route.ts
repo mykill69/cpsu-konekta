@@ -1,5 +1,6 @@
 ﻿import { NextRequest, NextResponse } from "next/server"
 import { verifyOTP } from "@/lib/otp-store"
+import { setSession } from "@/lib/session"
 
 export async function POST(req: NextRequest) {
   try {
@@ -25,11 +26,13 @@ export async function POST(req: NextRequest) {
       )
     }
 
-    return NextResponse.json({
+    const res = NextResponse.json({
       success: true,
       message: "OTP verified!",
       token: "sso-token-" + Date.now(),
     })
+    setSession(res, String(email))
+    return res
   } catch (error) {
     console.error("❌ Error:", error)
     return NextResponse.json(

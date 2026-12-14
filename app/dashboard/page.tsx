@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { useAuthStore } from '@/store/authStore'
-import { getSSORedirectUrl } from '@/lib/sso-token'
+import { getSSORedirectUrl, getSignedSSORedirectUrl } from '@/lib/sso-token'
 import { motion, AnimatePresence } from 'framer-motion'
 
 // Helper: Get base URL depending on environment
@@ -37,7 +37,7 @@ const systems = [
   { id: 'psis', name: 'PSIS', desc: 'Production & Sales', role: 'Staff', icon: '📊', color: '#4D7C0F', 
     url: process.env.NEXT_PUBLIC_PSIS_URL || '#' },
   { id: 'doctrack', name: 'DocTrack', desc: 'Document Tracking', role: 'Admin', icon: '📄', color: '#854D0E', 
-    url: process.env.NEXT_PUBLIC_DOCTRACK_URL || '/doctrack-v2/public/login' },
+    url: process.env.NEXT_PUBLIC_DOCTRACK_URL || '/doctrack/public/login' },
   { id: 'cpsu-listen', name: 'CPSU Listen', desc: 'Feedback System', role: 'All', icon: '👂', color: '#A16207', 
     url: process.env.NEXT_PUBLIC_CPSU_LISTEN_URL || '#' },
   { id: 'mdhu', name: 'MDHU Clinic', desc: 'Medical & Dental', role: 'All', icon: '🏥', color: '#B45309', 
@@ -92,7 +92,22 @@ export default function DashboardPage() {
     ? systemPath 
     : `${currentBaseUrl}${systemPath}`
 
-  if (systemId === 'snow' || systemId === 'doctrack') {
+  if (systemId === 'doctrack') {
+    // Open the tab now (inside the click) so popup blockers allow it, then send it to the signed link
+    const tab = window.open('', '_blank')
+    getSignedSSORedirectUrl(fullUrl, user.email)
+      .then((url) => { if (tab) tab.location.href = url; else window.location.href = url })
+      .catch((err: Error) => {
+        // No valid KonekTa session (e.g. logged in before SSO cookies existed): sign in again
+        tab?.close()
+        alert(err.message || 'Please sign in to KonekTa again to open DocTrack.')
+        useAuthStore.getState().logout()
+        router.replace('/auth/login')
+      })
+    return
+  }
+
+  if (systemId === 'snow') {
     const ssoUrl = getSSORedirectUrl(fullUrl, user.email)
     window.open(ssoUrl, '_blank')
     return
