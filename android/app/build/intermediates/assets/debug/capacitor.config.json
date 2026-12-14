@@ -1,0 +1,6 @@
+{
+	"appId": "com.cpsu.konekta",
+	"appName": "CPSU Konekta",
+	"webDir": "out",
+	"bundledWebRuntime": false
+}

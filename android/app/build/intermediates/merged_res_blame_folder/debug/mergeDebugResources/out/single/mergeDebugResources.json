@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.cpsu.konekta.app-main-31:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/drawable_splash.xml.flat",
+        "source": "com.cpsu.konekta.app-main-31:/drawable/splash.xml"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/drawable_ic_launcher.png.flat",
+        "source": "com.cpsu.konekta.app-main-31:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/xml_config.xml.flat",
+        "source": "com.cpsu.konekta.app-main-31:/xml/config.xml"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/xml_file_paths.xml.flat",
+        "source": "com.cpsu.konekta.app-main-31:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.cpsu.konekta.app-debug-29:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.cpsu.konekta.app-main-31:/mipmap-mdpi/ic_launcher.webp"
+    }
+]

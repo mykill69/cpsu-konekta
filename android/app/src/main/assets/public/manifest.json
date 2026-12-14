@@ -1,0 +1,21 @@
+{
+  "name": "CPSU KonekTa",
+  "short_name": "KonekTa",
+  "description": "Centralized Authentication System - One Login. All Systems.",
+  "theme_color": "#166534",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "id": "/",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/images/konekta_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
